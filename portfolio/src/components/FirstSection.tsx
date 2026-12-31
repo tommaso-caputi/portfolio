@@ -23,7 +23,7 @@ export default function FirstSection() {
                 Hi, I am Tommaso!
             </div>
             <p className="text-slate-500">
-                I&apos;m a passionate software engeneering student at Politecnico di Bari
+                I&apos;m a passionate software engineering student at Politecnico di Bari
                 with expertise in building modern, scalable, and user-friendly web and mobile apps.
             </p>
             <a href="https://tommasocaputi.altervista.org/portfolio/terminal/index.html" target="_blank" rel="noopener noreferrer" className="flex flex-row">
